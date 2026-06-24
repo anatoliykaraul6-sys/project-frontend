@@ -1,0 +1,271 @@
+body{
+    background-color: black;
+}
+
+
+.container{
+    color: white;
+    justify-content: space-between;
+}
+
+.navigation-logo{
+    padding: 10px;
+}
+
+.navigation-logo-icon-links{
+    justify-content: center;
+
+}
+.navigation-icon{
+    display: flex;
+    background-color: grey;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    justify-content: center;
+    
+    
+}
+
+.template-wrapper{
+    padding-left: 96px;
+    padding-right: 96px;
+}
+
+.template{
+    color: #D23166;
+}
+
+.sweet{
+    color:white;
+}
+
+.feels{
+    color: white;
+}
+
+.looking{
+    color: grey;
+}
+
+.button-wrapper{
+    background-color: #D23166;
+    border-radius: 5px;
+}
+
+.violet{
+    color: #D23166;
+}
+
+.img-wrapper{
+    display: flex;
+    width: 55%;
+    margin-left: 700px;
+    
+}
+
+.desc-wrapper{
+    color:grey;
+    width: 700px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.highlited-start{
+    color: white;
+}
+
+.highlited-end{
+    color: white;
+}
+
+.text{
+    color: white;
+}
+.bred{
+    color: white;
+}
+
+.card-square{
+    width: 100px;
+    height: 100px;
+    background-color: grey;
+    
+}
+
+.left-right-buttons{
+    display: flex; 
+        
+}
+
+.left{
+    display: flex;
+    background-color: grey;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+.right{
+    display: flex;
+    background-color: grey;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    
+}
+
+.cards-wrapper{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 96px;
+}
+
+.card-info-title{
+    color: white;
+}
+
+.card-info-desc{
+    color: grey;
+}
+
+.card-info-price-new{
+    color: white;
+}
+
+.card-info-price-old{
+    color: white;
+}
+
+.card-info-price-old{
+    color: grey;
+}
+
+.card-2-info-title{
+    color: white;
+}
+
+.card-2-info-desc{
+    color: grey;
+}
+
+.card-2-info-price-new{
+    color: white;
+}
+
+.card-2-info-price-old{
+    color: white;
+}
+
+.card-2-info-price-old{
+    color: grey;
+}
+
+.card-2{
+   
+}
+
+.card-3-info-title{
+    color: white;
+}
+
+.card-3-info-desc{
+    color: grey;
+}
+
+.card-3-info-price-new{
+    color: white;
+}
+
+.card-3-info-price-old{
+    color: white;
+}
+
+.card-3-info-price-old{
+    color: grey;
+}
+
+.card-4-info-title{
+    color: white;
+}
+
+.card-4-info-desc{
+    color: grey;
+}
+
+.card-4-info-price-new{
+    color: white;
+}
+
+.card-4-info-price-old{
+    color: white;
+}
+
+.card-4-info-price-old{
+    color: grey;
+}
+
+.main-container{
+    padding: 96px;
+}
+
+.main-container-simple-order{
+    color: white;
+}
+
+.main-container-desc{
+    color: grey;
+}
+
+.steps {
+    position: relative;
+    margin-left: 20px;
+    padding: 96px;
+}
+
+.steps::before {
+    ;
+    left: 15px;
+    top: 20px;
+    width: 2px;
+    height: 120px;
+    background: gray;
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.circle {
+    width: 30px;
+    height: 30px;
+    border: 1px solid white;
+    border-radius: 50%;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #1a0000;
+    z-index: 1;
+}
+
+.step p {
+    margin-left: 15px;
+    color: white;
+}
+
+.ice-cream-img{
+    display: flex;
+    justify-content: flex-end;
+}
